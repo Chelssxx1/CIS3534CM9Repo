@@ -6,15 +6,19 @@
 #read equipment from a file, write updates & errors to file
 
 ##---->>>> Use a try/except clause to import the JSON module
+try:
+    import json
+except ImportError:
+    print("The json module could not be imported.")
 
 
+     
 
-##---->>>> Create file constants for the file names; file constants can be reused
-##         There are 2 files to read this program: equip_r.txt and equip_s.txt
-##         There are 2 files to write in this program: updated.txt and errors.txt
-      
-
-
+# file constants
+ROUTER_FILE = "equip_r.txt"
+SWITCH_FILE = "equip_s.txt"
+UPDATED_FILE = "updated.txt"
+ERROR_FILE = "errors.txt"
 
 
 #prompt constants
